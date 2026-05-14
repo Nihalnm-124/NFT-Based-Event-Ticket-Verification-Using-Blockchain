@@ -1,8 +1,16 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+// src/App.test.js
 
-test('renders learn react link', () => {
+import { render, screen } from "@testing-library/react";
+import App from "./App";
+
+test("renders blockchain event pass heading", () => {
+
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+
+  const headingElement = screen.getByText(
+    /Blockchain Event Pass Verification/i
+  );
+
+  expect(headingElement).toBeInTheDocument();
+
 });

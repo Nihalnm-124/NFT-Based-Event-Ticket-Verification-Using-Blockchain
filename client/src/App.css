@@ -1,3 +1,5 @@
+/* src/App.css */
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -9,6 +11,7 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
+  padding: 20px;
 }
 
 .card {
@@ -39,10 +42,27 @@ button {
   color: white;
   font-size: 16px;
   cursor: pointer;
+  transition: 0.3s;
 }
 
 button:hover {
   background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.input-box {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  box-sizing: border-box;
 }
 
 .info-box {
@@ -51,4 +71,17 @@ button:hover {
   background: #f3f4f6;
   border-radius: 10px;
   word-wrap: break-word;
+}
+
+hr {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 500px) {
+
+  .card {
+    width: 90%;
+    padding: 25px;
+  }
 }

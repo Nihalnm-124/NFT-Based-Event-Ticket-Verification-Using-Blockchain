@@ -15,7 +15,9 @@ contract EventPass is ERC721, Ownable {
 
     mapping(uint256 => PassDetails) public passInfo;
 
-    constructor() ERC721("CollegeEventPass", "CEP") {
+    constructor()
+        ERC721("CollegeEventPass", "CEP")
+    {
         tokenCounter = 1;
     }
 
@@ -23,7 +25,7 @@ contract EventPass is ERC721, Ownable {
         address student,
         string memory eventName,
         string memory studentName
-    ) public onlyOwner {
+    ) public {
 
         uint256 tokenId = tokenCounter;
 
@@ -46,7 +48,10 @@ contract EventPass is ERC721, Ownable {
             address
         )
     {
-        require(_ownerOf(tokenId) != address(0), "Pass does not exist");
+        require(
+            _ownerOf(tokenId) != address(0),
+            "Pass does not exist"
+        );
 
         PassDetails memory details = passInfo[tokenId];
 
